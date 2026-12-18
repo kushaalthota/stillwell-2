@@ -1,0 +1,8 @@
+data/
+node_modules/
+mobile/www/
+mobile/ios/App/App/public/
+mobile/android/app/src/main/assets/public/
+*.sqlite
+*.sqlite-*
+*.sqlite.key

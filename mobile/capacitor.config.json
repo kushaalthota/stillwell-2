@@ -1,0 +1,12 @@
+{
+  "appId": "org.stillwell.school",
+  "appName": "Stillwell",
+  "webDir": "www",
+  "backgroundColor": "#f7f8f3",
+  "server": {
+    "hostname": "localhost",
+    "androidScheme": "https",
+    "iosScheme": "capacitor"
+  },
+  "ios": { "contentInset": "automatic" }
+}
